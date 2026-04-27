@@ -10,7 +10,6 @@ public class დავალება5 {
                 count++;
             }
             i++;
-
         }
         count = სიტყვა.length() - count;
         System.out.println("სიტყვა შეიცავს " + count + " თანხმოვანს");

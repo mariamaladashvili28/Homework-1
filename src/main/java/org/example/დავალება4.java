@@ -1,8 +1,6 @@
 package org.example;
 
-import java.util.concurrent.ForkJoinPool;
-
-public class homework4 {
+public class დავალება4 {
     public static void main(String[] args) {
         String სიტყვა = "პროგრამული უზრუნველყოფა";
         String ხმოვანი = "აეიოუ";

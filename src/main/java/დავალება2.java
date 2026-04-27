@@ -1,4 +1,4 @@
-public class homework2 {
+public class დავალება2 {
     public static void main(String[] args){
         String winadadeba = "Homework";
 

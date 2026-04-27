@@ -1,8 +1,6 @@
 package org.example;
 
-import org.w3c.dom.ls.LSOutput;
-
-public class homework5 {
+public class დავალება5 {
     public static void main(String[] args) {
         String სიტყვა = "ტესტირება";
         int i = 0;
